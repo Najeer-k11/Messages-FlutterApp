@@ -11,8 +11,8 @@ A fast, private SMS and MMS app for Android, built with Flutter in a Material 3 
 Messages sorts your inbox on-device, surfaces one-time codes and bank transactions, and never
 sends your messages anywhere.
 
-**[Download the latest APK](https://github.com/softpixel-in/Messages-FlutterApp/releases)** ·
-[Case study](https://softpixel.in/work/messages/)
+**[Download the latest APK](https://github.com/Najeer-k11/Messages-FlutterApp/releases)** ·
+[Privacy policy](PRIVACY.md)
 
 > **Status:** in active development. SMS is complete; MMS (photo) sending and receiving is new
 > and still being tested across carriers.
@@ -167,7 +167,7 @@ graph TD
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/softpixel-in/Messages-FlutterApp.git
+   git clone https://github.com/Najeer-k11/Messages-FlutterApp.git
    cd Messages-FlutterApp
    ```
 
@@ -229,5 +229,4 @@ See the [LICENSE](LICENSE) file for details.
 
 ---
 
-Made by [softpixel](https://softpixel.in), an app and web studio in Hyderabad.
-Read how Messages was built in the [case study](https://softpixel.in/work/messages/).
+Made by [Najeer](https://github.com/Najeer-k11).
